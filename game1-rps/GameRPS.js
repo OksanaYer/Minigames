@@ -10,14 +10,12 @@ if (!fromUser || !choices.includes(fromUser)){
 
 let fromComp = choices[Math.floor(Math.random() * 3)]; //random 1 to 3
 console.log(`You: ${fromUser}\nComputer: ${fromComp}`); //choices
-
-
 // the same- win -lose
 if (fromUser === fromComp){
         console.log("Draw!!!Try again");
     }else if (
-        (fromUser === "rock" && fromComp === "scissors")||
         (fromUser === "paper" && fromComp === "rock")||
+        (fromUser === "rock" && fromComp === "scissors")||
         (fromUser === "scissors" && fromComp === "paper")
     ){
         console.log("You win!");
